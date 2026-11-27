@@ -1,15 +1,15 @@
 {
   "user": "sarathdev",
-  "generated_at": "2026-11-27T11:37:41+00:00",
+  "generated_at": "2026-11-27T12:05:29+00:00",
   "start": "2025-11-23",
   "end": "2026-11-27",
-  "total": 1,
-  "active_days": 1,
-  "current_streak": 0,
+  "total": 3,
+  "active_days": 2,
+  "current_streak": 1,
   "longest_streak": 1,
   "best_day": {
-    "date": "2026-10-26",
-    "count": 1
+    "date": "2026-11-27",
+    "count": 2
   },
   "monthly": {
     "2025-11": 0,
@@ -24,7 +24,7 @@
     "2026-08": 0,
     "2026-09": 0,
     "2026-10": 1,
-    "2026-11": 0
+    "2026-11": 2
   },
   "days": [
     {
@@ -1714,7 +1714,7 @@
     },
     {
       "date": "2026-10-26",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
@@ -1874,8 +1874,8 @@
     },
     {
       "date": "2026-11-27",
-      "level": 0,
-      "count": 0
+      "level": 4,
+      "count": 2
     }
   ]
 }
