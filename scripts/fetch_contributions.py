@@ -82,7 +82,6 @@ def main() -> None:
 
     payload = {
         "user": USER,
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "start": days[0]["date"],
         "end": days[-1]["date"],
         "total": sum(d["count"] for d in days),

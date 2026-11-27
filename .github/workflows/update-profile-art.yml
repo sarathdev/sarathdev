@@ -27,12 +27,13 @@ jobs:
           python-version: "3.11"
 
       - run: pip install -r scripts/requirements.txt
+
+      # Rebase before generating anything: the tree is still clean here, so
+      # this can never conflict, and the commit below always fast-forwards.
+      - run: git pull --rebase origin main
+
       - run: python scripts/fetch_contributions.py sarathdev data/contributions.json
       - run: python scripts/render_heatmap_svg.py data/contributions.json contrib-heatmap.svg
-
-      # Pick up anything committed while this job was running, so the push
-      # below is always a fast-forward.
-      - run: git pull --rebase --autostash origin main
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
