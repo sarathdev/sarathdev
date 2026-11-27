@@ -10,6 +10,12 @@ name: Update profile art
 permissions:
   contents: write
 
+# One refresh at a time: a second run committing on a stale checkout would be
+# rejected as non-fast-forward.
+concurrency:
+  group: update-profile-art
+  cancel-in-progress: false
+
 jobs:
   heatmap:
     runs-on: ubuntu-latest
@@ -23,6 +29,10 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - run: python scripts/fetch_contributions.py sarathdev data/contributions.json
       - run: python scripts/render_heatmap_svg.py data/contributions.json contrib-heatmap.svg
+
+      # Pick up anything committed while this job was running, so the push
+      # below is always a fast-forward.
+      - run: git pull --rebase --autostash origin main
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
