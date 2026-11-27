@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="440" viewBox="0 0 490 440" role="img" aria-label="Info card: Sarath Sasi, iOS developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="440" viewBox="0 0 490 440" role="img" aria-label="Info card: Sarath Sasi, senior iOS engineer">
 <style>
   text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:12px}
   .line{opacity:0;transform:translateX(-6px);animation:slide .32s ease-out forwards}
   @keyframes slide{to{opacity:1;transform:translateX(0)}}
-  .bar{animation:grow .6s ease-out .1s backwards}
-  @keyframes grow{from{opacity:0}}
 </style>
 <rect x="1" y="1" width="488" height="438" rx="12" fill="#0d1117" stroke="#21262d"/>
 <circle cx="22" cy="20" r="4" fill="#ff5f56"/>
@@ -13,23 +11,21 @@
 <text class="line" x="22" y="24" fill="#8b949e" style="animation-delay:.05s">neofetch · sarath@github</text>
 <line x1="22" y1="38" x2="468" y2="38" stroke="#21262d"/>
 <text class="line" x="22" y="72" fill="#d4af37" font-size="17" font-weight="600" style="animation-delay:.15s">Sarath Sasi</text>
-<text class="line" x="22" y="94" fill="#c9d1d9">iOS Developer · Swift, UIKit, SwiftUI</text>
-<text class="line" x="22" y="134" fill="#d4af37" font-weight="600" style="animation-delay:0.35s">Now</text>
-<text class="line" x="108" y="134" fill="#c9d1d9" style="animation-delay:0.35s">iOS Developer · Swift &amp; SwiftUI</text>
-<text class="line" x="22" y="168" fill="#d4af37" font-weight="600" style="animation-delay:0.51s">Exp</text>
-<text class="line" x="108" y="168" fill="#c9d1d9" style="animation-delay:0.51s">7+ years building iOS apps</text>
-<text class="line" x="22" y="202" fill="#d4af37" font-weight="600" style="animation-delay:0.67s">Stack</text>
-<text class="line" x="108" y="202" fill="#c9d1d9" style="animation-delay:0.67s">Swift · SwiftUI · UIKit · Obj-C</text>
-<text class="line" x="108" y="220" fill="#c9d1d9" style="animation-delay:0.73s">Combine · Core Data · Xcode</text>
-<text class="line" x="22" y="256" fill="#d4af37" font-weight="600" style="animation-delay:0.83s">Also</text>
-<text class="line" x="108" y="256" fill="#c9d1d9" style="animation-delay:0.83s">C# · .NET · TypeScript</text>
-<text class="line" x="22" y="290" fill="#d4af37" font-weight="600" style="animation-delay:0.99s">Builds</text>
-<text class="line" x="108" y="290" fill="#c9d1d9" style="animation-delay:0.99s">DeepSeekSDK · AIRouterSDK</text>
-<text class="line" x="108" y="308" fill="#c9d1d9" style="animation-delay:1.05s">Covid-19 Update · Circle-Di-Graph</text>
-<text class="line" x="22" y="344" fill="#d4af37" font-weight="600" style="animation-delay:1.15s">Open</text>
-<text class="line" x="108" y="344" fill="#c9d1d9" style="animation-delay:1.15s">49 public repos · since 2015</text>
-<text class="line" x="22" y="378" fill="#d4af37" font-weight="600" style="animation-delay:1.31s">Links</text>
-<text class="line" x="108" y="378" fill="#c9d1d9" style="animation-delay:1.31s">iosappdreams.blogspot.in</text>
-<text class="line" x="108" y="396" fill="#c9d1d9" style="animation-delay:1.37s">linkedin.com/in/sarath-sasi-ios</text>
-<text class="line" x="22" y="420" fill="#8b949e" style="animation-delay:1.57s">▌ open to iOS &amp; AI work</text>
+<text class="line" x="22" y="94" fill="#c9d1d9">Senior iOS engineer · tech lead</text>
+<text class="line" x="22" y="134" fill="#d4af37" font-weight="600" style="animation-delay:0.35s">Base</text>
+<text class="line" x="108" y="134" fill="#c9d1d9" style="animation-delay:0.35s">Doha, Qatar</text>
+<text class="line" x="22" y="168" fill="#d4af37" font-weight="600" style="animation-delay:0.51s">Stack</text>
+<text class="line" x="108" y="168" fill="#c9d1d9" style="animation-delay:0.51s">Swift · SwiftUI · UIKit · Obj-C</text>
+<text class="line" x="108" y="186" fill="#c9d1d9" style="animation-delay:0.57s">Combine · SwiftData · Core Data</text>
+<text class="line" x="22" y="222" fill="#d4af37" font-weight="600" style="animation-delay:0.67s">Also</text>
+<text class="line" x="108" y="222" fill="#c9d1d9" style="animation-delay:0.67s">Go · PostgreSQL · WebRTC · SvelteKit</text>
+<text class="line" x="22" y="256" fill="#d4af37" font-weight="600" style="animation-delay:0.83s">Built</text>
+<text class="line" x="108" y="256" fill="#c9d1d9" style="animation-delay:0.83s">Apple Pay provisioning · card SDK</text>
+<text class="line" x="108" y="274" fill="#c9d1d9" style="animation-delay:0.89s">Signal-based secure messaging</text>
+<text class="line" x="22" y="310" fill="#d4af37" font-weight="600" style="animation-delay:0.99s">Prev</text>
+<text class="line" x="108" y="310" fill="#c9d1d9" style="animation-delay:0.99s">Accenture · ThoughtFocus · Concentrix</text>
+<text class="line" x="22" y="344" fill="#d4af37" font-weight="600" style="animation-delay:1.15s">Links</text>
+<text class="line" x="108" y="344" fill="#c9d1d9" style="animation-delay:1.15s">sarathsasi.ardiva.net</text>
+<text class="line" x="108" y="362" fill="#c9d1d9" style="animation-delay:1.21s">linkedin.com/in/sarath-sasi-ios</text>
+<text class="line" x="22" y="420" fill="#8b949e" style="animation-delay:1.41s">▌ shipping iOS since 2015</text>
 </svg>
