@@ -47,18 +47,17 @@ I also work across Android and cross-platform tools, and on backend services whe
 
 ---
 
-### 📌 Featured work
+### 📌 Selected work
 
-<!--
-  Replace with your best 3-4 repositories. Pinned repos on your profile already
-  show below this README, so this section works best for a one-line story each.
-  Suggested format per line:
-  - **[repo-name](https://github.com/sarathdev/repo-name)**: what it does, and the stack. 
--->
+Details on my [portfolio](https://sarathsasi.ardiva.net/#work). Most of this work is client or internal, so the code is not public.
 
-- **[Portfolio](https://sarathsasi.ardiva.net/)**: my personal site, built and hosted on Cloudflare Pages.
-- **[repo-name](https://github.com/sarathdev/repo-name)**: one line on what it does and the stack.
-- **[repo-name](https://github.com/sarathdev/repo-name)**: one line on what it does and the stack.
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **Card-present payments SDK** | Point-of-sale SDK shipped as XCFrameworks so partner apps can accept card payments. Passed Worldpay certification and drives an Ingenico terminal over BLE for EMV chip and NFC tap. | Swift, XCFrameworks, BLE, EMV, NFC |
+| **Card management and Apple Pay provisioning** | Card management app for credit union cardholders (balances, alerts, card on/off) with a native Apple Pay provisioning plugin for adding cards to Apple Wallet. | Swift, PassKit, Objective-C, Ionic Cordova |
+| **Secure government messaging** | High-security internal messaging platform forked from Signal, with username-only identity and an in-house MDM that keeps device data in country. | Swift, SwiftUI, Signal Protocol, NanoMDM |
+| **Push-to-talk platform, next generation** | Architecture audit of a field-operations voice estate and a replacement design on a WebRTC SFU with floor control, priority interruption and recording. | Go, LiveKit, WebRTC, QUIC, NATS |
+| **Multi-tenant control plane** | Isolated tenant stacks managed by a central control plane, with tenant lifecycle management and a bilingual English/Arabic operations console. | Go, Chi, PostgreSQL, SvelteKit, TypeScript |
 
 ---
 
