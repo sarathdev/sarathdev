@@ -1,10 +1,10 @@
 {
   "user": "sarathdev",
   "start": "2025-12-07",
-  "end": "2026-12-08",
-  "total": 59,
+  "end": "2026-12-09",
+  "total": 60,
   "active_days": 12,
-  "current_streak": 7,
+  "current_streak": 0,
   "longest_streak": 7,
   "best_day": {
     "date": "2026-12-07",
@@ -23,7 +23,7 @@
     "2026-09": 0,
     "2026-10": 1,
     "2026-11": 30,
-    "2026-12": 28
+    "2026-12": 29
   },
   "days": [
     {
@@ -1643,7 +1643,7 @@
     },
     {
       "date": "2026-10-26",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
@@ -1813,12 +1813,12 @@
     },
     {
       "date": "2026-11-29",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
       "date": "2026-11-30",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
@@ -1828,27 +1828,27 @@
     },
     {
       "date": "2026-12-02",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
       "date": "2026-12-03",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
       "date": "2026-12-04",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
       "date": "2026-12-05",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
       "date": "2026-12-06",
-      "level": 4,
+      "level": 2,
       "count": 1
     },
     {
@@ -1859,7 +1859,12 @@
     {
       "date": "2026-12-08",
       "level": 4,
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "level": 0,
+      "count": 0
     }
   ]
 }
