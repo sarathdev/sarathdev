@@ -35,7 +35,7 @@ I also ship cross-platform with **Flutter**, work across Android where needed, a
 <div align="center">
 
 <!-- Icons from skillicons.dev. Add or remove only what you want to be hired for. -->
-<img src="https://skillicons.dev/icons?i=swift,apple,xcode,flutter,dart,kotlin,go,postgres,svelte,docker,git,githubactions&perline=12" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=swift,apple,flutter,dart,kotlin,go,postgres,svelte,cloudflare,docker,git,githubactions&perline=12" alt="Tech stack" />
 
 </div>
 
