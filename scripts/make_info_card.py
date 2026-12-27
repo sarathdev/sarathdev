@@ -23,12 +23,12 @@ LINE_H, EXTRA_H = 34, 20
 ROWS = [
     ("Base", ["Doha, Qatar"]),
     ("Stack", ["Swift · SwiftUI · UIKit · Obj-C", "Combine · SwiftData · Core Data"]),
-    ("Also", ["Go · PostgreSQL · WebRTC · SvelteKit"]),
-    ("Built", ["Apple Pay provisioning · card SDK", "Signal-based secure messaging"]),
+    ("Also", ["Flutter · Go · PostgreSQL · SvelteKit"]),
+    ("Built", ["Apple Pay provisioning · card SDK", "Ardiva · Signal-based secure messaging"]),
     ("Prev", ["Accenture · ThoughtFocus · Concentrix"]),
     ("Links", ["sarathsasi.ardiva.net", "linkedin.com/in/sarath-sasi-ios"]),
 ]
-FOOTER = "shipping iOS since 2015"
+FOOTER = "11 years · shipping iOS since 2015"
 
 
 def esc(s: str) -> str:
