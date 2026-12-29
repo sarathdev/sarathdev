@@ -4,6 +4,8 @@
 
 <img src="./info-card.svg" width="700" alt="Sarath Sasi, Senior iOS Engineer and Tech Lead" />
 
+<p><b>Senior iOS engineer for payments</b> · EMV &amp; NFC · Apple Pay provisioning · SDKs shipped as XCFrameworks · Doha, Qatar</p>
+
 <p>
   <a href="https://sarathsasi.ardiva.net/"><img src="https://img.shields.io/badge/Portfolio-sarathsasi.ardiva.net-111827?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
   <a href="https://ardiva.net/"><img src="https://img.shields.io/badge/Ardiva-Qatar%20Tech%20Jobs-0F766E?style=for-the-badge&logo=safari&logoColor=white" alt="Ardiva" /></a>
@@ -44,14 +46,31 @@ I also ship cross-platform with **Flutter**, work across Android where needed, a
 | **iOS** | Swift, SwiftUI, UIKit, Objective-C, Combine, async/await, XCTest, XCFrameworks, PassKit |
 | **Payments** | EMV chip and NFC, card terminal integration, Worldpay certification, Apple Pay |
 | **Architecture** | Modular apps, MVVM, clean architecture, SDK and framework design |
-| **Cross-platform** | Flutter, Dart, Kotlin, Jetpack Compose, Xamarin, Ionic Cordova |
+| **Cross-platform** | Flutter, Dart, Kotlin, Jetpack Compose |
 | **Backend and tooling** | Go, PostgreSQL, SvelteKit, Cloudflare Workers + D1, Docker, OAuth2 / OIDC, WebRTC / LiveKit |
+
+---
+
+### 🌱 Open source
+
+Small, root-cause fixes that come with tests and follow each project's conventions (changelogs, changesets, docs).
+
+**Merged**
+- [VeryGoodOpenSource/very_good_cli#1898](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1898): `very_good create` now reports a failed post-generation step (for example `pub get`) with a clear recovery message and a non-zero exit code, instead of crashing with a raw `ProcessException`. Merged to `main`.
+- [ReactiveX/rxdart#821](https://github.com/ReactiveX/rxdart/pull/821): fixed `switchMap` stalling after pause/resume on broadcast sources by forwarding each listener's pause/resume to its sink. Six-line fix plus regression tests for `StreamController.broadcast` and `PublishSubject`. Merged to the `integration/pr-821` branch, pending release.
+
+**In review**
+- [yonaskolb/XcodeGen#1693](https://github.com/yonaskolb/XcodeGen/pull/1693): scheme `run.executable` can reference a target in another project (`Project/Target`) instead of silently falling back to the first build target (#1258).
+- [felangel/bloc#5033](https://github.com/felangel/bloc/pull/5033): new `prefer_bloc_provider` lint rule for `bloc_lint`, with tests and docs.
+- [langchain-ai/langchainjs#12615](https://github.com/langchain-ai/langchainjs/pull/12615): `JsonOutputParser` throws `OutputParserException` on invalid JSON, so retry and fallback handlers can catch it.
+- [noemica-io/open-claude-in-chrome#60](https://github.com/noemica-io/open-claude-in-chrome/pull/60): native host hardening (path-traversal-safe disk writes, bounded framing buffers, request routing that expires stale entries).
+- [Milad-Akarie/auto_route_library#2358](https://github.com/Milad-Akarie/auto_route_library/pull/2358): skip the optional `Key` parameter in generated routes.
 
 ---
 
 ### 📌 Selected work
 
-Details on my [portfolio](https://sarathsasi.ardiva.net/#work). Most of this work is client or internal, so the code is not public.
+Details on my [portfolio](https://sarathsasi.ardiva.net/#work). The client work below is under NDA, so the code isn't public. I'm happy to walk through the architecture and design decisions on a call.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -64,22 +83,21 @@ Details on my [portfolio](https://sarathsasi.ardiva.net/#work). Most of this wor
 
 ---
 
-### 🌱 Open source
+<!--
+  Uncomment each section once its links exist.
 
-Actively contributing to Flutter, iOS and developer-tooling projects — genuine, tested fixes over quantity.
+### 🔭 Code you can inspect
 
-**Merged**
-- [VeryGoodOpenSource/very_good_cli#1898](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1898) — report post-generation setup failures instead of throwing
+| Repo | What it shows |
+| :-- | :-- |
+| [swift-emv-tlv](https://github.com/sarathdev/swift-emv-tlv) | EMV BER-TLV parser, tag dictionary and APDU builders, tested against EMVCo examples |
+| [applepay-provisioning-demo](https://github.com/sarathdev/applepay-provisioning-demo) | SwiftUI in-app provisioning flow with a Go mock issuer |
 
-**Open**
-- [ReactiveX/rxdart#821](https://github.com/ReactiveX/rxdart/pull/821) — forward pause/resume on the broadcast path so `switchMap` resumes its inner stream *(approved by a maintainer)*
-- [Milad-Akarie/auto_route_library#2358](https://github.com/Milad-Akarie/auto_route_library/pull/2358) — skip optional `Key` parameter in generated routes
-- [noemica-io/open-claude-in-chrome#60](https://github.com/noemica-io/open-claude-in-chrome/pull/60) — harden native host disk writes, framing, and request routing
-- [felangel/bloc#5033](https://github.com/felangel/bloc/pull/5033) — `prefer_bloc_provider` lint rule for bloc_lint
-- [yonaskolb/XcodeGen#1693](https://github.com/yonaskolb/XcodeGen/pull/1693) — fix scheme run executable referencing an external project target
-- [langchain-ai/langchainjs#12615](https://github.com/langchain-ai/langchainjs/pull/12615) — throw `OutputParserException` from JsonOutputParser on invalid JSON
+### ✍️ Writing
 
----
+- Why switchMap stalled after pause/resume on broadcast streams (rxdart #821)
+- How Ardiva runs on Cloudflare Workers + D1
+-->
 
 <div align="center">
 
